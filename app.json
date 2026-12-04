@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Хруст",
+    "slug": "hrust-orders",
+    "version": "1.0.0",
+    "userInterfaceStyle": "light",
+    "ios": { "supportsTablet": true },
+    "web": { "bundler": "metro", "output": "single" }
+  }
+}
